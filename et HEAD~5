@@ -1,0 +1,549 @@
+[33m1e41e89[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31msource/master[m[33m)[m Merge pull request #3 from gaetanBloch/dependabot/npm_and_yarn/pug-code-gen-3.0.2
+[33m744346c[m Bump pug-code-gen from 3.0.1 to 3.0.2
+[33m5d73cd1[m Update README.md
+[33meb33fd7[m Removed socket.io
+[33mb5051ba[m Added socket.io dependency
+[33m529f504[m Update README.md
+[33mc4157a8[m Update README.md
+[33m457c9e3[m Update README.md
+[33md5b7e93[m Update README.md
+[33mcac2248[m Update README.md
+[33mf91ccf8[m Update README.md
+[33m6e7d037[m Update README.md
+[33mb56bc92[m Fixed price given to stripe
+[33m27f4dd3[m Fixed sidenav Login / Logout conditional display
+[33mee7dba1[m Fixed environment variable reference
+[33m12c9ad9[m Fixed Validation Errors on Signup Form
+[33m2ee80be[m Fixed Deleting Product
+[33m41279de[m Prepared for AWS deployment
+[33mbea18e7[m Added morgan to set up Request Logging
+[33m8dc215b[m Added assets compression
+[33mfdcf14a[m Setting secure response headers with helmet
+[33m9f31de0[m Setting up environment variables
+[33m0f2e4a1[m Updated Main Style
+[33m2337336[m Handle the Checkout Success
+[33m137bbd2[m Got Rid of Post Order Route
+[33m82a6aee[m Redirect Checkout Cancel Route to Checkout Page
+[33m51cabce[m Add Checkout Cancel Route
+[33m24f8f44[m Add Checkout Success Route
+[33m5537256[m Use Stripe in the Checkout Page
+[33m85c0a9a[m Create the Stripe Session and forward the session id to the Checkout View
+[33m620923e[m Set up Stripe
+[33mc95cb86[m Added Stripe dependency
+[33mdc93e1d[m Added Stripe Script to the Checkout Page
+[33m896d7b2[m Added A Link to The Checkout Page in the Cart Page
+[33mb4b0268[m Added Style To the Checkout Page
+[33m7a29234[m Add Content to the Checkout Page to Display the Products and the total price
+[33mf4be3bd[m Calculate The the total Price of all products in the cart and pass it to the checkout page
+[33m1ece334[m Pass The Products contained in the cart to the Checkout Page
+[33maf5b0d5[m Render the Checkout Page In the Shop Controller
+[33m31fa6e6[m Set up a Route for the Checkout Page
+[33m5bcfece[m Added a basic Checkout Page
+[33md8751ef[m Remove the product from the DOM without reloading the page
+[33ma11c4ea[m Send and Handle delete product request
+[33m79ad28e[m Return dummy json object on success and failure
+[33m083044d[m Update Admin Controller to handle the delete product route
+[33mb83c2e7[m Modify the route to delete product to use a DELETE HTTP method
+[33m73ad31c[m Get the input values of the product ID and the CSRF token
+[33ma765826[m React to a click on the delete product button
+[33mf221818[m Add the admin.js script to the Admin Products Page
+[33m5e08dac[m Added Pagination to the Admin Product List
+[33m5ea1603[m Added Pagination to the Product List
+[33m3b75cb2[m Updated the Pagination template to use relative path
+[33m9b17148[m Extract the Pagination template
+[33mb02e249[m Added dynamic Pagination Controls
+[33mf84eb45[m Do not display the first Page if the current page is the first page
+[33mabd50d9[m Added current page in the product list and style the active page
+[33m4ba2ff1[m Prepared Products Pagination Data on the Server
+[33m986d214[m Retrieve chunk of Data with pagination on products
+[33mb66e4e0[m Better styling for the product images
+[33m5dbcc94[m Styled the pagination Links
+[33m33f7ceb[m Added Pagination Links
+[33mff79574[m Fixing the Position of the Invoice Links
+[33m0db4e11[m New product Images
+[33md58ac8c[m Delete product File when deleting the Product
+[33m275a9d2[m Delete previous product file when editing it
+[33m14f0a7e[m Added Utility method to delete a file
+[33mab8368a[m Added Image for new Product
+[33mf01fb18[m Generate a proper Invoice with Order data with pdfkit
+[33m003b5bc[m Generate a Dummy Invoice with pdfkit
+[33macd046b[m Added pdfkit dependency
+[33m0d2b086[m Streaming the content of the invoice instead of preloading the whole file
+[33m09266d0[m Restricting the Invoice Access for the User
+[33m55b3e99[m Set File Type Headers to download the invoice PDF file
+[33mf82e86b[m Download Order invoice file
+[33m257aaf2[m Serving the Product images statically
+[33m0312efe[m Added Product Image
+[33m39d5417[m Fixed refactoring bug
+[33m7a15692[m Refactored the Admin Controller
+[33maad9624[m Update the imagePath in the Edit Product only if we chose another image
+[33m1b865a0[m Store the imagePath in the product
+[33m3caa396[m Filtering Files by Mimetype
+[33m5f98c9d[m Configured Multer to Adjust FileName and FilePath
+[33mb9c3c0d[m Use Multer to handle file upload in Multi Part Form Data
+[33m2c50608[m Added File Picker in the Add / Edit Product Page
+[33m38ab00b[m Re-use Error Controller code for 500 Errors
+[33mec6d64c[m Moved the utility methods to the root of the project
+[33m494deb2[m Using the Error Handling Middleware Correctly
+[33m212389e[m Forward the Error with next() Everywhere in the application and then render the 500 page with the Middleware
+[33m4bcfbb9[m Using next() with new Error() in case of unexpected error and redirecting to 500 page using app.js middleware
+[33m8b37f2b[m Simulate MongoDB Error
+[33ma1b5a6a[m Added Route and Handler for 500 Unexpected Error Page
+[33m570f039[m Updated not-found error page to 404
+[33m0257145[m Added 500.ejs template Page
+[33mb1e5c43[m Throw an Error instead of logging it in app.js
+[33mcdd4a2f[m Minor changes in error style and add Title to Add / Edit Product
+[33mfc66d76[m Fix The Delete Product feature
+[33mba938c0[m Added Proper Validation Messages
+[33m868c999[m Add the _id when rendering the edit product page after Validation Error
+[33m058b4b9[m Fixed Signup Template for style application condition
+[33m389f781[m Fixed Login Template for style application condition
+[33mcc1ce23[m Fixed Edit Product Template for style application condition
+[33ma67e388[m Pass the validationErrors Parameters to the Ad and Edit Product view
+[33m556db41[m Add invalid style for textarea
+[33m051e031[m Add Classes to the inputs when invalid
+[33m0de45c4[m Handle validation Errors for the Edit Page in the Admin Controller
+[33m8c6b335[m Refactored The admin Routed to use the same validators
+[33m1308ad8[m Add Validity Handlers For the Edit Page Route
+[33m4710d99[m Added overall Validation for The Add Product Page
+[33mc2198b2[m Added Validation For the add product Page
+[33m606697b[m Updated edit-product.ejs
+[33m585f5d7[m Fixed Signup Page
+[33mc3d7985[m Sanitized user Data (normalizing email, trimming passwords etc.)
+[33mb14f5a9[m Improve the Login Validation User experience
+[33md23aee7[m Add Styling For Invalid inputs
+[33m347ba7d[m Add Invalid Class in case of validation error to the Signup Form
+[33m0889e74[m Fix signup.ejs template
+[33m23e3d53[m Add Invalid Class in case of validation error to the Login Form
+[33mf9bb828[m Keep the User Input even when there is a Validation Error In Signup Page
+[33mb405a49[m Keep the User Input even when there is a Validation Error In Login Page
+[33m60f1564[m Send back an HTTP status of 422 Validation Error
+[33m0ee7f9b[m Refactored Validation to re-use validation code
+[33mf9bd6e7[m Add validation For the email in the Signup Page
+[33m38ee471[m Add validation For the password in the Signup Page
+[33m6b19069[m Check for the email existence when signing up asynchronously in the validation part
+[33m9e7fcf3[m Check for password equality in the Sign up Form
+[33mc6b4884[m Added Validators for the password in Login Page
+[33m26926d6[m Added Custom validator
+[33mbe24248[m Display and customize validation message
+[33mec6b575[m Set up Basic validation in the Auth Controller for the Login page email
+[33m082da0f[m Added middleware to check ta the input email has an email value in the Auth Routes
+[33mc350b5b[m Added express-validator dependency
+[33m2e687fa[m Fixed Product Edition
+[33m1b3ba16[m Added CSRF token in the delete product action
+[33mdab4428[m Protect the Product from being deleted by another User
+[33m420dc1d[m Protect the Product from being edited by another User
+[33mc75c261[m Prevent unauthorized user to see admin products that were not created by him
+[33m37550aa[m Added the Logic to update the User password
+[33m74cc319[m Add the password Token in the POST request
+[33m93ff43a[m Handling the route to reset the password with the Token
+[33md40ae00[m Add The UserId in the POST request for updating the Password
+[33m40f5b35[m Check the Reset Password Token Before rendering the New Password Page in Auth Controller
+[33m564a8df[m Added Handler for New Password Page in Auth Controller
+[33m544726e[m Added the New Password Form Page
+[33m97d22c7[m Using sendinblue to send emails
+[33m2fb35cd[m Using mailtrap to send emails
+[33mdc01f93[m Implemented the reset password token Logic
+[33mb0e5fc8[m Updated User Model to handle Reset Token
+[33madfde81[m Styling the reset password Link
+[33mc4571d6[m Added the Link to the reset Password Page
+[33m5434d22[m Added getReset Route Handler in the Auth Controller
+[33m097a510[m Added Reset Routes
+[33mc5022b5[m Added Reset Password Page
+[33mf1d2b28[m Send an email when successfully signing up
+[33m671f21b[m Configured nodemailer transporter
+[33m93e00ac[m Added nodemailer dependency
+[33m588f105[m Send an Error message when the signing up with an already existing email address
+[33m81f9581[m Send an Error message when the password is not valid
+[33m99aace5[m Extract the Get Error Message to an external method
+[33mca1f2b9[m Check if the flash error is an empty array meaning no error and then setting it to null
+[33m6f3c3ca[m Added style for error-message__error class
+[33mbae3789[m Added style for error-message class
+[33mee4c609[m Flash the error message and pass it to the login page
+[33medeb825[m Add Error Message in the Login Page
+[33meff3c81[m Added the Flash middleware in app.js
+[33me67eefd[m Added connect-flash dependency
+[33m251a0d6[m Removed isAuthenticated in every request since its added in the locals in the middleware
+[33med86f3a[m CSRF fux in navigation.ejs
+[33m105a870[m Fix the "Order Now" control by modifying the Order Model
+[33m6c961f7[m Added CSRF field when doing a POST request for deleting a product in the cart and ordering
+[33mb74334d[m Added CSRF field when doing a POST request for adding to the cart
+[33md3c8b75[m Added CSRF field when doing a POST request for signing up
+[33madcb82f[m Added CSRF field when doing a POST request for logging
+[33m8a0e974[m Added CSRF field when doing a POST request for editing product
+[33m81b1a55[m Fix the create-order route to be a a post request
+[33mb0ca2b8[m Add the CSRF Token to all request via a middleware in the app.js
+[33m146c986[m Add the Authenticated status to all request via a middleware in the app.js
+[33m3a06a15[m Passing the CSRF Token to the view
+[33m9d98614[m Added the CSRF Token in the Navigation bar for POST Logout
+[33m539ab27[m Added the CSRF Protection as a middleware in the app.js
+[33m62d47fa[m Fixed is-auth middleware
+[33md812ae8[m Added csurf dependency
+[33m5702a19[m Protect the Cart and Orders routes with the Auth Middleware
+[33mc77f702[m Protect the Admin routes with the Auth Middleware
+[33m13677b0[m Added is-auth middleware
+[33m8f65d57[m Working on Route Protection
+[33mea7b817[m Decrypt the password and compare it to the one stored in the DB to login
+[33m13c10a5[m Do not reach for an existing user when logging in anymore
+[33md329619[m Bug fix in the consecutive then blocks
+[33m123c583[m Bug fix: Remove curly braces around bcrypt
+[33m01ae885[m Encrypt the stored password with bcrypt
+[33m417c609[m Added brcyptjs dependency
+[33m4bf52c3[m Bug fix
+[33m67e0716[m Added Debug script
+[33m796b60f[m Removed automatic creation of User on startup
+[33m6d96a15[m Handle the Signup User creation in the Auth Controller
+[33m4d021f9[m Updated the User Model
+[33mbf30966[m Changed the POST action link of the Signup Form
+[33mdd2abac[m Bug Fix
+[33mc2ccc48[m Added POST and GET Signup Route handlers in the Auth Controller
+[33m2e43b27[m Added GET and POST Signup Routes
+[33mdc64d7c[m Added getLogout Route
+[33m0729354[m Added Signup Links in the Navigation Bar
+[33ma8675bc[m Improvements on the Signup Page
+[33mda203f5[m Added Signup Page
+[33m47e7798[m Guarantee that we redirect after the session is properly populated by calling save and then redirecting in the callback
+[33m80f65ee[m Do not display "Add to Cart" in the Product Detail Page when not Authenticated
+[33m5befc5a[m Bug Fix when we are logged out to still have access to the list of Porducts
+[33m268705f[m Re-use the middleware to store the Mongoose User Model instead of just the data to get access to all the functionalities
+[33mfce5760[m Do not display "Add to Cart" Controls if not Authenticated
+[33mf9f0794[m Added Style for Sidebar Logout Button
+[33meb69ffa[m Display the Correct Links depending on the Authentication situation in the sidebar
+[33ma2292b1[m Display the Login Link when not Authenticated and the Logout Link when Authenticated
+[33mc8fdc7f[m Do not Display Cart and Order Links when not Authenticated
+[33m0ca732d[m Added Logout handler to destroy the session in the Auth Controller
+[33m27e7f88[m Added POST Route for Logout
+[33m20aac7c[m Enhance Style for button in the Navigation Bar
+[33m0da2747[m Added Style for button in the Navigation Bar
+[33m4ee3d22[m Added Logout Button in the Navigation Bar
+[33m85b7a26[m Use the user stored in the session
+[33m54f816a[m Set the authenticated state from the session when rendering the pages
+[33mecdb654[m Fetching the User and store it in the session on Login
+[33m7e522e9[m Used MongoDB to Store Sessions
+[33mbaf517f[m Added connect-mongodb-session dependency
+[33mdb93589[m Used the Session Middleware
+[33m9eb8f2a[m Initialized the Session Middleware
+[33mf58acde[m Added express-session dependency
+[33m5a2818d[m Configuring Cookies
+[33me141a60[m Setting and getting a Cookie
+[33m450f474[m Adding the Request Driven Login Solution which is not working
+[33m9e62e0c[m Fixed css Import
+[33m9951373[m Set the userIsLoggedIn in the request after Login
+[33m842a45e[m Added POST Login Route and Controller method
+[33mfc9d7af[m Added Login Form Page
+[33md890eac[m Make sure that the Login Link is active when on the Login Page
+[33m83c10ef[m Use Auth Controller in Auth Routes
+[33mb8e8e59[m Added AuthController
+[33m520fc9c[m Use the authRoutes in app.js
+[33m2a21d18[m Added Auth Routes Handler
+[33m75966c0[m Added Login Link in the header and removed Admin Links
+[33md6bf740[m Display the list of Orders
+[33ma9b6317[m Clear the Cart once the Order is placed
+[33m959e4e2[m Add ClearCart method in the User Model
+[33m39786da[m Storing All Order Data in the DB
+[33mebc9248[m Place Order From the UI Cart Page
+[33m118a870[m Added Order Model
+[33m3938762[m Delete Product From cart In the Cart Page
+[33mb67c7b1[m Added deleteProductFromCart method in User Model
+[33mf9c6b04[m Loading the Cart Page
+[33mb0143ac[m Ability to add Product from the UI
+[33m1c294bc[m Added addToCart method in User Model
+[33mf80e9df[m Added the user Id when creating the Product and addign a side note
+[33m3a49e77[m Adjusted the Product and and user Models to add their relations
+[33m1ff8680[m Fixed User creation
+[33mc437f20[m Added the User in every request
+[33ma8f2be3[m Create a new User on Connect
+[33m0e85966[m Created the User Model
+[33mbc056d6[m Ability to delete a Product from the Admin Products Page
+[33m246852b[m Edit Product Functionality
+[33me7129e5[m Added Edit Product Form PAge
+[33m6f0ae9d[m Getting a Single Product Details
+[33md7219eb[m Displaying the list of products in the Index, Products and Admin products Page
+[33me196f2e[m Add New Product to the DB with the UI through Mongoose
+[33m67bb0b7[m Created the Product Schema
+[33m503f7b0[m Connect to MongoDB via Mongoose
+[33m984c585[m Improved Style of the Orders Page
+[33m0a3dab0[m Display the Orders Summary Page
+[33m04986ad[m Added getOrders method in the User Model
+[33mceceaec[m Added Relational Order Data with all product info and user info too
+[33mdc55c3d[m Use updateOne instead of deprecated update method
+[33m2f9e890[m Add Order Now from the Cart Page
+[33md30ae26[m Created addOrder method in the User Model
+[33m7eaeaa5[m Delete a Product from Cart Page
+[33mca3192e[m Added deleteProductFromCart in User Model
+[33m00abe0c[m Redirect to '/cart' after adding a product
+[33m83ac4c6[m Refactored getCart method
+[33m8786a5d[m Display the cart Page content
+[33m1c3ea6f[m Implement the getCart Method in User Model to return all products infos
+[33mbf31904[m Added getCart method in the User Model
+[33m0188892[m Storing several occurrences of the same product in the cart
+[33m886e57f[m Fix bug in add to cart _id
+[33m3c0851d[m Only store the reference to the product with the id in the cart
+[33m46161bf[m Added Add To Cart functionnality in the UI
+[33mb364a2a[m Fix User Model by adding a build method instead of several constructors
+[33m6f2616b[m Use Actual user Model and put it in the request
+[33m20b5d03[m Created a copy constructor in the User Model
+[33mf046758[m Added add to Cart method in the User Model
+[33me2d7264[m Added the relation bextween Prouduct and User by settinh the userId in the Product
+[33ma849828[m Added the UserId in the Product Model
+[33m673d7eb[m Setting up the new user in the request
+[33m60277a6[m Removed useless 'then'
+[33m5b6860d[m Refactored User Model
+[33m043e298[m Bug fix
+[33mcd140e1[m Refactored the Product Model
+[33m1f938cf[m Refactored the User Model
+[33m6e752a6[m Added findById static method in User Model
+[33mf7052fd[m Added save method to User Model
+[33m5e22330[m Created User Model
+[33m5a2722f[m Small refactoring
+[33m712cba5[m Added Delete product functionnality in the UI Admin Products Page
+[33ma693da9[m Bug fix in creating new Product
+[33mb7659db[m Added deleteById method in Product Model
+[33m2833774[m Update product refactoring
+[33m961f315[m Possibility to Update the Product from the UI
+[33m4ee77c2[m Possibility to update or save a product in the Product Model
+[33mc21605e[m Use _id instead of id in edit-product.ejs
+[33m9fc90ee[m Display the Edit proiduct Form
+[33m06b7b00[m Pass the right id to the Edit and Delete Buttons on The Admin Products Page
+[33m3ae3180[m Re-use details EJS snippet
+[33mcbbd5ac[m Added details button to the index Page
+[33m518ae1c[m Display the details of a single product
+[33m52ad8c1[m Added findById method in Product Model
+[33ma125810[m Display the Admin Products page with the list of all products
+[33m852f7ee[m Display the Proiducts and Index page with the list of all products
+[33ma66cc69[m Update the fetchAll utils method
+[33mff43821[m Created fetchAll method in Product Model
+[33m355c764[m Creating a Product with MongoDB
+[33m8c14dfd[m Fix and continue using the database connection
+[33m56490e8[m Refactored the Product Model and use the database connection
+[33m24d6195[m Finishing the database connection
+[33m9331db7[m Changed the product Model
+[33m6879e96[m Created the database connection
+[33med41968[m Added mongodb dependency
+[33m855de7e[m Displaying Orders
+[33m1e08d05[m Pass the orders to the Order Page
+[33m757b300[m Got rid of the checkout page
+[33m2787fef[m Clean-up The cart after Ordering
+[33mcf6b3f4[m Storing CartItems and OrderItems
+[33mc262671[m Added Route for creating an Order
+[33mbe02e34[m Added Order Button to the Cart Page
+[33ma20bc2f[m Set up Realtions between Users, Orders and OrderItems
+[33mb2ad360[m Added Order and OrderItem Models
+[33m9cc76c5[m Deleting Related Items and Deleting Cart Products
+[33m71a9216[m Adding Existing Products and Retrieving Cart Items
+[33me19c1ad[m Add Cart Styling
+[33m515cc28[m Adding new Products to the Cart
+[33m2c51661[m Creating and fetching a Cart
+[33m4b2b45d[m Added One-To-Many and Many-To-Many relations between Users, Products, Carts and CartItems
+[33m37f8e68[m Added Cart Item Model
+[33m13b03c8[m Created the Cart Model
+[33m5a89f52[m Get the product for the specific user registered and the product id speicified
+[33mbb0ed85[m Get all products for the specific user registered
+[33m4752612[m Using "Magic" Association method proivided by sequelize
+[33mb7c2162[m Storing the user in all request because of registered middleware
+[33m3e302de[m Creating a Dummy User on startup if doesn't exist
+[33mafdc8ca[m Added a One-To-Many Relationship between a User and Products
+[33m9aecbd2[m Created User Model
+[33m45453ca[m Delete a product in the DB
+[33m6b71a61[m Update the product in the DB
+[33m9bf58fe[m Use the findByPk method in getEditProduct
+[33mfc9465c[m Display the list of products in admin products and refactored to use the same method everywhere
+[33m8946dd2[m Go back to using the findByPk
+[33mf7a83fa[m Use alternative with findAll and where argument
+[33m81e55c6[m Changed image style
+[33mbfdf6ad[m Getting a single product with findByPk method of sequelize
+[33m65723e8[m Small format change
+[33m18c066a[m Small format change
+[33m1443f29[m Use the findAll method of sequelize to retrieve all products in shop controller
+[33mdaec51c[m Insterting Data and Creating Product
+[33m430e1c5[m Change database config
+[33m3303051[m Automatically initialize the DB with sequelize
+[33m7393716[m Defined the Product Model
+[33mac37cc0[m Change the way we import sequelize
+[33mc3ea4bf[m Added .vscode in .gitignore
+[33m3e693f9[m Connecting to the MySQL DB via sequelize
+[33m38b520d[m Added sequelize dependency
+[33m6205338[m Used the findById method inthe products controller
+[33m49f1c8e[m Added findById method in product Model to select from the DB
+[33mdc10519[m Use save product in the products controller
+[33ma18286a[m Added save method to do INSERT request in the DB
+[33mde19699[m Refactored shop controller
+[33m5eee5fb[m Fetching all products from the DB on Products Page
+[33md96c7f1[m Fetching all products from the DB on Index Page
+[33m332a023[m Execute request to fetch all products from the controller
+[33me54e88e[m Remove db interaction from app.js
+[33m691cc15[m Clean up product controller
+[33m68244ae[m Log the result of the SQL request or the error
+[33m633c00b[m Changed Database settings
+[33m4e2838c[m Changed database configuration
+[33m4dab46c[m Execute query from the database
+[33m585ce24[m Created database utils file
+[33m04b9d1f[m Added mysql2 dependency
+[33m99b8ffc[m Bug fix when deleting a product not present in the cart
+[33m2525a9e[m Actually delete the product from the cart when clicking on the delete button
+[33mf6a2e6f[m Added the product id in the post request
+[33m8237ff1[m Added a button to delete a cart item
+[33m26886e2[m Display the lis of products in the cart page
+[33m96ad333[m Bug fix in get Cart
+[33m8ae0a61[m Check if the cart is empty
+[33m5b2960a[m Get the list of products in the cart
+[33m3691c4f[m Store only the product id in the cart products instead of the entire product
+[33m19fcff9[m Delete the product from the cart when deleted from the list
+[33m3fcc774[m Renamed postDeleteProduct
+[33m32729fc[m minor change
+[33m53a7421[m Delete the product from the cart when deleted from the list of products
+[33mb4247fa[m Added delete product from cart method
+[33mc472fcb[m Small change
+[33m94cefc0[m Add delete product functionality
+[33mc691cd7[m Added hidden input filed with the product ID
+[33m23b81b3[m Added delete product by ID in Product Model
+[33m3dd8c95[m Edit the Product Data
+[33mc0035dc[m Update the product in the collection if the id exists
+[33m25d68e7[m Link the control to the Edit Page
+[33m2701619[m Pre-populate the Edit Product Page with Product Data
+[33m0183f43[m Get the product from th id in the controller and pass it to the view
+[33mea535f3[m Changed edit-product path
+[33m056dd31[m Using query params
+[33mdff6a1a[m Use only the edi-product template
+[33m97b3d6b[m Update the quantity when a product is added several times in the cart
+[33m7806306[m Update the total quantity of the cart
+[33m6c5cf81[m Pass the price as a number when persisting the product
+[33m5e7591d[m Bug fix
+[33mf401b06[m Fixed bug when checking product id
+[33m270c4c2[m Fix bug in utils.js
+[33mf4643a0[m Post the product to the cart
+[33md7ed9e7[m Add the Cart Model and and a addProduct method
+[33me741a5c[m Re-use add-to-card template
+[33m894e648[m Pass the product ID with POST request to add to Cart
+[33md37389e[m Rendering the Product Detail View
+[33md5006be[m Loading the product details data
+[33m9b6fe40[m Extracting Dynamic parameter product id
+[33m03aee7f[m Added the Product ID to the path
+[33m41d1a76[m Handling responsive design
+[33mc5cedd8[m Added New styles
+[33mf52cc55[m Added Orders Page
+[33mc8f8aa0[m Refactored product lists views
+[33mf500211[m Added add to cart submit button to list of products page
+[33m45a70ce[m Added Cont and edit and delete controls on admin/products page
+[33m8dd5b60[m Re-use the product list fragments
+[33m6ce085e[m Fix bug switching price and description
+[33mc0502e4[m Display all data in the product lists
+[33m1613043[m Added more data to the Product
+[33m3190280[m Added Content in the Admin Product Page
+[33m8ed36ed[m Added Content in the Cart Page
+[33m85e6a9d[m Added Content in the Index Page
+[33me12cf66[m Routes refactoring
+[33m693adb8[m Use a shop Controller to handler the shop related routes
+[33mf3660b0[m Added an Admin Controller to handler the admin routes
+[33m964d67d[m Registered the admin/products route
+[33ma6d6c80[m Registered the checkout route
+[33m67d2dc1[m Registered the cart route
+[33m39eaf08[m Registered the Index and the Products routes
+[33me9d8419[m Add new Navigation Link
+[33mb2f420d[m Added needed views
+[33m61e4b32[m Move the shop page to shop directory and rename it to product list
+[33m282d264[m Move the add product page to admin directory
+[33m9b00e85[m Fixed and Refactored the File Storage Code
+[33m14869e1[m Display the products asynchronously after reading them from the file
+[33m8931429[m Read the products from the file
+[33m6133ec1[m Fixed persistence of products to file
+[33md4ffc1e[m Log the error in case when writing product file
+[33m558775b[m Save the newly added product to the file
+[33m70a53ef[m Read the products.json file to extract existing products
+[33m8e98776[m Added data folder to .gitignore
+[33mc366d3f[m Use the product model in the products controller
+[33m4766dc5[m Added Product Model class
+[33mc7d68db[m Use an Error Controller to handle the Page Not Found
+[33m53b681d[m Externalize the getProducts fucntion in the controller and use it in the shop page
+[33m8d3e9a3[m Use proper import of adminRoutes in app.js
+[33m62e0c8a[m Only exports the router from admin.js routes
+[33m112dfb7[m Externaliaze postAddProduct function to the controller
+[33m26e0c7b[m Created Products Controller and externaliaze getAddProduct function
+[33m0324d17[m Removed unused utils function
+[33m2d99061[m Fix path value to null for page not found
+[33m8c256dc[m Removed not-found.js file and handle route in app.js
+[33m18c5f8a[m Cleaned up project to keep only EJS related files and config
+[33m78ac8d6[m Set the active route in the header
+[33mcdb219c[m Use partial htlm code includes in add product page
+[33me78d4af[m Use partial html code includes in shop page
+[33m69402b9[m Use partial htlm code includes in not found page
+[33ma512761[m Use EJS to loop through all products and display them
+[33m8f247b5[m Display a message xhen there are products to display
+[33m62cb010[m Added EJS shop page
+[33m0183939[m Added EJS add product page
+[33ma789d63[m use EJS for the not found page
+[33mfd60e38[m Use EJS as template engine
+[33meb6eca1[m Use the main layout for the not-found page
+[33m6d23533[m Use main layout for the product page
+[33m3a53dda[m Use the main layout in shop page
+[33m8268072[m Set up handlebars main layout
+[33ma725f24[m Loop through all the products in the product template
+[33md08dc25[m Used handlebars to display the shop page
+[33ma2815a5[m Used handlebars to display product page
+[33m79bc0ae[m Using handlebars template for not found page
+[33maf82a0a[m Switch templating engine from handlebars to pug
+[33mc3e01c8[m Passing the active route path to the pug templates
+[33md8aeae5[m Used the main-layout in the shop page
+[33m9a9a7b8[m Used main-lyout in the add-product page
+[33m88b4d78[m Use the main-layout for the not-found page
+[33m3727c44[m Add main-layout pug template
+[33mefebe47[m Render the not-found template
+[33m4631575[m Added not-found.pug template file
+[33m62f9be0[m Render the add-product.pug file
+[33m07db939[m Added add-product.pug template
+[33mac0f133[m Conditionnaly display the products or a message
+[33m6e1a139[m Display dinamically a product item for eac product added
+[33m2c49c75[m Enhance the shop.html and shop.pug files to display a product
+[33m3d95406[m Display the tile passed to the template
+[33m0a3006b[m Pass data to the shop pug template
+[33mee5d172[m Render the shop pug file
+[33md1826ab[m Added shop.pug template file
+[33mb3dd346[m Use pug template engine with express
+[33me4be4b5[m Added template engines dependencies
+[33m5408c08[m Sharing products data across Requests & Users
+[33m3a4ec8b[m Edited shop.html page
+[33m8168ad5[m Edited add-product.html page
+[33mfe30ed2[m Added forms.css styles
+[33m2f09d82[m Changed product.css styling
+[33m85a4052[m Changed main.css styles
+[33mbd946e7[m Added product.css file
+[33m380a2c0[m Changed Centered style
+[33mac2bb2e[m Linked the product page to main css file
+[33mb399e4b[m Link the Page Not Found to the css file
+[33m74dbd12[m Link the shop page to the css file
+[33mf12904c[m Fix path import
+[33m4b94276[m Grant acces to public directory serving static files
+[33mabcb5fe[m Add main.css file
+[33m120c81a[m Style the Page Not Found Page
+[33m4bf8805[m Changed colors
+[33m084e432[m Center the input and button on the product page
+[33m63a437f[m Style the input and the button of the product page
+[33m5755654[m Style the header of the add-product page
+[33m0f1b7da[m Added Style fo the main part of the shop Page
+[33mec5e213[m Styled the header of the shop.html page
+[33m823fa01[m Fixed add-product route to html file
+[33mfef3c07[m Use Helper file to re-use the root directory
+[33mfe899fb[m Returned Status of 404 when Page Not Found
+[33maaa56a4[m Use separate route and html files for the Page Not found Error
+[33m38784c6[m Resolve admin.html page when accessing admin routes
+[33m5a17481[m Serve the shop.html page when the '/' route gets loaded
+[33m6fd20b8[m Added shop.html Page
+[33m41393d4[m Added add-product.html Page
+[33ma7b5876[m Filtering Route Paths
+[33mc437eec[m Added 404 Error Page
+[33m013afb6[m Using Express Router for Shop Routes
+[33m5f77d6f[m Using Express Router for Admin Routes
+[33m6e92048[m Limited Middleware execution to POST Requests
+[33m589874b[m Added body parsing middleware to parse the body sent from the form
+[33m77984bc[m Added body-parser dependency
+[33m5e3c3dc[m Add a form and send a post request with the product title on submit
+[33m5af8dea[m Add middleware that match specific paths
+[33maf9a4c2[m Removing http import using only express
+[33m46e757c[m Sending a response in the last middleware
+[33m122ac80[m Added Express middlewares
+[33mc9d9391[m Set up Express in App.js
+[33m46c7acf[m Added Express dependency
+[33m36bd211[m Added nodemon dependency and npm start script
+[33m89cadc8[m Initialized npm project
+[33m6a71c77[m Create README.md
+[33ma10348e[m Added .gitignore
